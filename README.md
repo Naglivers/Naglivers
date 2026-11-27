@@ -1,82 +1,43 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&text=Lucas%20Ventura&fontSize=44&fontAlignY=38&desc=Construindo%20produtos%20digitais%20com%20curiosidade%20e%20intencionalidade.&descAlignY=58&color=0:0f172a,50:312e81,100:6366f1&fontColor=f8fafc&descColor=c7d2fe" width="100%" alt="Apresentação de Lucas Ventura">
-</p>
+# Lucas Neves Ventura
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1300&color=818CF8&center=true&vCenter=true&width=650&lines=Transformando+ideias+em+experi%C3%AAncias+digitais.;C%23+%E2%80%A2+Node.js+%E2%80%A2+React+Native+%E2%80%A2+SQL+Server.;Aprendendo%2C+construindo+e+evoluindo+a+cada+projeto." alt="Apresentação animada">
-</p>
+**Desenvolvedor Full Stack · São Paulo, SP**
 
-## ◈ Olá, eu sou o Lucas
+Tenho cinco anos de experiência desenvolvendo software para a indústria. Na GTR Consultoria, trabalhei com **C#/.NET e Node.js no back-end**, **Angular e React no front-end** e **Node-RED** para integrar bancos de dados. Nos meus projetos pessoais, também uso React Native e Expo para desenvolver para web e celular.
 
-Desenvolvedor com **6 anos de experiência**, interessado em transformar problemas reais em produtos simples, úteis e bem cuidados.  
-Tenho experiência com aplicações e integrações em **C#**, **Node.js**, **Node-RED** e bancos de dados **SQL Server**, e sigo expandindo essa base com projetos mobile e web.
+Estou aberto a oportunidades em desenvolvimento full stack. [Entre em contato por e-mail](mailto:lucasventura06@gmail.com).
 
-> Construir é dar forma a uma ideia. Melhorar é aprender com ela.
+## Projetos
 
-## ◈ O que estou construindo
+| Projeto | O que você encontra |
+| --- | --- |
+| [**Facilitei**](https://github.com/Naglivers/Facilitei-SistemaPatrimonial) | Sistema para controlar aluguéis, despesas e documentos por imóvel. Desenvolvido em JavaScript, com autenticação e armazenamento no Supabase. |
+| [**Pokéatlas**](https://github.com/Naglivers/PokedexApp) | Pokédex que consulta a PokéAPI, compara até quatro Pokémon e salva equipes no dispositivo. Feita com React Native, Expo e TypeScript. |
+| [**Checkpoint**](https://github.com/Naglivers/RetroAchievementsApp) | Aplicativo para explorar jogos, jogadores e conquistas do RetroAchievements. Usa React Native e Expo Router e tem interface em português, inglês e espanhol. |
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## Experiência
 
-### Produtos e interfaces
+**GTR Consultoria · Desenvolvedor Full Stack**  
+2021 – novembro de 2026
 
-Aplicações responsivas, fluxos claros e experiências que funcionam bem tanto no celular quanto na web.
+- Integrei o sistema de gestão da produção (MES) da GTR a **mais de 20 ERPs** de clientes industriais e levei **9 integrações à produção**.
+- Desenvolvi fluxos em Node-RED para ler e gravar dados diretamente nos bancos do MES e dos ERPs. Trabalhei com SQL Server, PostgreSQL e Progress OpenEdge.
+- Criei serviços em C#/.NET e Node.js, interfaces em Angular e React e relatórios em FastReport para acompanhar volumes produzidos e índices de refugo.
 
-</td>
-<td width="50%" valign="top">
+**Wishop · Assistente de Informática**  
+2020 – 2022
 
-### Sistemas e integrações
+- Integrei o Bling ao e-commerce e automatizei a emissão de notas fiscais de pedidos do Mercado Livre, Shopee, Magalu e AliExpress.
+- Fiz a manutenção dos computadores usados na operação.
 
-APIs, automações, fluxos conectados e banco de dados para produtos que precisam crescer com consistência.
+## Formação
 
-</td>
-</tr>
-</table>
+**Bacharelado em Ciência da Computação** pela Universidade Cruzeiro do Sul, concluído em 2025.
 
-## ◈ Caixa de ferramentas
+<details>
+<summary>11 cursos de extensão na Faculdade de Tecnologia Rocketseat · 2025</summary>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,nodejs,ts,react,reactnative,expo,supabase,mysql,postgres,git,github,vscode&theme=dark" alt="C#, .NET, Visual Studio Community, Node.js, TypeScript, React, React Native, Expo, Supabase, bancos de dados, Git, GitHub e VS Code">
-</p>
+- **Desenvolvimento e automação** · Formação em C# (100 h), Formação em Node.js (50 h), IA para Devs (30 h) e Automação com n8n (3 h).
+- **Produto e liderança** · Liderança Técnica (5 h), Da estratégia ao produto (3 h) e Inovação (3 h).
+- **Comunicação e produtividade** · Inglês para Devs (30 h), Produtividade com IA (5 h), Comunicação assertiva (2 h) e Gestão de Tempo (2 h).
 
-| Área | Tecnologias e prática |
-| :-- | :-- |
-| **Backend** | C#, .NET, Node.js e APIs |
-| **Dados** | Microsoft SQL Server, PostgreSQL, modelagem e consultas |
-| **Automação** | Node-RED, integrações e fluxos de trabalho |
-| **Ambiente** | Visual Studio Community, VS Code, Git e GitHub |
-| **Produto** | TypeScript, React Native, Expo e Supabase |
-
-```text
-             IDEIA  ──►  PROTÓTIPO  ──►  PRODUTO
-
-       entender          experimentar       melhorar
-       simplificar       implementar        evoluir
-       colaborar         testar             entregar
-```
-
-## ◈ Em foco
-
-- Criando experiências mobile com React Native e Expo
-- Construindo APIs e integrações com C# e Node.js
-- Automatizando processos e conectando serviços com Node-RED
-- Trabalhando com SQL Server, Supabase e PostgreSQL
-- Evoluindo projetos do protótipo a uma solução utilizável
-
-## ◈ Princípio
-
-```bash
-$ ./build --mindset
-
-experience      ████████████████████  6 anos
-curiosity       ████████████████████  ativa
-consistency     ████████████████░░░░  em progresso
-ideas           ██████████████████░░  em construção
-coffee          ████████████░░░░░░░░  necessário
-```
-
-<p align="center">
-  <sub>Feito por <a href="https://github.com/Naglivers">Lucas Ventura</a> · sempre aprendendo e construindo.</sub><br>
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0f172a,50:312e81,100:6366f1" width="100%" alt="">
-</p>
+</details>
